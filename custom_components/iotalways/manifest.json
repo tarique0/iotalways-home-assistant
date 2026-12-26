@@ -1,0 +1,14 @@
+{
+  "domain": "iotalways",
+  "name": "IoTAlways",
+  "codeowners": [
+    "@tarique0"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/tarique0/iotalways-home-assistant",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/tarique0/iotalways-home-assistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

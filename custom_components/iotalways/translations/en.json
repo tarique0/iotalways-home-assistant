@@ -1,0 +1,171 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to IoTAlways",
+        "description": "Log in at iotalways.com, open Configure and copy the API key.",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "pick": {
+        "title": "What should {project} show?",
+        "description": "Pick entities in Home Assistant. You can leave a list empty and change everything later.",
+        "data": {
+          "fields": "Values to show (up to 24)",
+          "lights": "Lights on the dashboard (up to 8)",
+          "buttons": "Things to switch from the dashboard (up to 8)",
+          "settings": "Values to set from the dashboard (up to 8)",
+          "name_items": "Also name them on the dashboard"
+        },
+        "data_description": {
+          "fields": "Temperatures, power, battery, weather and so on.",
+          "lights": "Shows whether something is on, open or at home.",
+          "buttons": "Switches, lamps, fans, covers, scripts and scenes. It works both ways.",
+          "settings": "Thermostats, numbers and drop-down lists. It works both ways.",
+          "name_items": "Fills in the name, unit and limits, so you do not have to open Configure on iotalways.com."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New API key needed",
+        "description": "IoTAlways does not accept the API key any more. Copy the new one from Configure on iotalways.com.",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "iotalways.com cannot be reached. Check the internet connection and try again.",
+      "invalid_auth": "This API key is not correct. Copy it again from Configure on iotalways.com.",
+      "full": "There are not enough free places on the dashboard. Pick fewer, or switch unused ones off in Configure on iotalways.com.",
+      "cannot_name": "The dashboard items could not be named. Switch this option off to continue, and name them in Configure on iotalways.com."
+    },
+    "abort": {
+      "already_configured": "This project is already connected.",
+      "reauth_successful": "The new API key works."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "IoTAlways",
+        "menu_options": {
+          "pick": "Choose what to show and control",
+          "fields": "Field numbers",
+          "lights": "Light numbers",
+          "buttons": "Button numbers",
+          "settings": "Setting numbers",
+          "timing": "How often"
+        }
+      },
+      "pick": {
+        "title": "What should {project} show?",
+        "description": "An entity that stays in the list keeps its place on the dashboard.",
+        "data": {
+          "fields": "Values to show (up to 24)",
+          "lights": "Lights on the dashboard (up to 8)",
+          "buttons": "Things to switch from the dashboard (up to 8)",
+          "settings": "Values to set from the dashboard (up to 8)",
+          "name_items": "Also name them on the dashboard"
+        },
+        "data_description": {
+          "fields": "Temperatures, power, battery, weather and so on.",
+          "lights": "Shows whether something is on, open or at home.",
+          "buttons": "Switches, lamps, fans, covers, scripts and scenes. It works both ways.",
+          "settings": "Thermostats, numbers and drop-down lists. It works both ways.",
+          "name_items": "Fills in the name, unit and limits, so you do not have to open Configure on iotalways.com."
+        }
+      },
+      "fields": {
+        "title": "Field numbers",
+        "description": "Choose exactly which entity goes to which field. On the dashboard now: {names}",
+        "data": {
+          "n1": "Field 1",
+          "n2": "Field 2",
+          "n3": "Field 3",
+          "n4": "Field 4",
+          "n5": "Field 5",
+          "n6": "Field 6",
+          "n7": "Field 7",
+          "n8": "Field 8",
+          "n9": "Field 9",
+          "n10": "Field 10",
+          "n11": "Field 11",
+          "n12": "Field 12",
+          "n13": "Field 13",
+          "n14": "Field 14",
+          "n15": "Field 15",
+          "n16": "Field 16",
+          "n17": "Field 17",
+          "n18": "Field 18",
+          "n19": "Field 19",
+          "n20": "Field 20",
+          "n21": "Field 21",
+          "n22": "Field 22",
+          "n23": "Field 23",
+          "n24": "Field 24"
+        }
+      },
+      "lights": {
+        "title": "Light numbers",
+        "description": "Choose exactly which entity goes to which light. On the dashboard now: {names}",
+        "data": {
+          "n1": "Light 1",
+          "n2": "Light 2",
+          "n3": "Light 3",
+          "n4": "Light 4",
+          "n5": "Light 5",
+          "n6": "Light 6",
+          "n7": "Light 7",
+          "n8": "Light 8"
+        }
+      },
+      "buttons": {
+        "title": "Button numbers",
+        "description": "Choose exactly which entity goes to which button. On the dashboard now: {names}",
+        "data": {
+          "n1": "Button 1",
+          "n2": "Button 2",
+          "n3": "Button 3",
+          "n4": "Button 4",
+          "n5": "Button 5",
+          "n6": "Button 6",
+          "n7": "Button 7",
+          "n8": "Button 8"
+        }
+      },
+      "settings": {
+        "title": "Setting numbers",
+        "description": "Choose exactly which entity goes to which setting. On the dashboard now: {names}",
+        "data": {
+          "n1": "Setting 1",
+          "n2": "Setting 2",
+          "n3": "Setting 3",
+          "n4": "Setting 4",
+          "n5": "Setting 5",
+          "n6": "Setting 6",
+          "n7": "Setting 7",
+          "n8": "Setting 8"
+        }
+      },
+      "timing": {
+        "title": "How often",
+        "data": {
+          "send_every": "Send the values every",
+          "check_every": "Look for button presses every"
+        },
+        "data_description": {
+          "send_every": "At least 15 seconds. The dashboard counts as offline when nothing arrives for a while.",
+          "check_every": "At least 5 seconds. A shorter time reacts faster and asks more of the website."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "iotalways.com cannot be reached. Check the internet connection and try again.",
+      "invalid_auth": "This API key is not correct. Copy it again from Configure on iotalways.com.",
+      "full": "There are not enough free places on the dashboard. Pick fewer, or switch unused ones off in Configure on iotalways.com.",
+      "cannot_name": "The dashboard items could not be named. Switch this option off to continue, and name them in Configure on iotalways.com.",
+      "twice": "The same entity is chosen twice."
+    }
+  }
+}
